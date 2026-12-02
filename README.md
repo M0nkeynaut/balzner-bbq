@@ -1,5 +1,7 @@
 # Balzner BBQ – neue Webseite (Entwurf)
 
+> **Dieses Projekt ist vibe-codet.** Der gesamte Code wurde von der KI Claudet (Anthropic) geschrieben. M0nkeynaut hat die Anforderungen formuliert, die Ergebnisse ausprobiert und über die nächsten Schritte entschieden.
+
 ## 1. Was das ist
 
 Ein Entwurf für die neue Webseite von **Balzner BBQ** (Grillcatering, Grillkurse, Gewürze, Fleisch und Wild aus Balzers).
@@ -102,3 +104,9 @@ Die Seite braucht nur einen Webserver für statische Dateien. Zum Ansehen reicht
 1. Repository auf GitHub anlegen und die Dateien hochladen (gratis nur mit **öffentlichem** Repo).
 2. Im Repository unter **Settings → Pages**: Source „Deploy from a branch“, Branch `main`, Ordner `/ (root)`.
 3. Nach ca. 1 Minute ist die Seite unter `https://<benutzer>.github.io/<repo>/` erreichbar.
+
+## Mitwirkende
+
+- [M0nkeynaut](https://github.com/M0nkeynaut): Idee, Anforderungen, Tests
+- [Claudet](https://claude.ai) (Anthropic): Code und Dokumentation
+
