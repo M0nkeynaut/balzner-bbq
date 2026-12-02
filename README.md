@@ -110,3 +110,7 @@ Die Seite braucht nur einen Webserver für statische Dateien. Zum Ansehen reicht
 - [M0nkeynaut](https://github.com/M0nkeynaut): Idee, Anforderungen, Tests
 - [Claudet](https://claude.ai) (Anthropic): Code und Dokumentation
 
+
+---
+
+*Vibe-codet mit [Claudet](https://claude.ai) (Anthropic).*
